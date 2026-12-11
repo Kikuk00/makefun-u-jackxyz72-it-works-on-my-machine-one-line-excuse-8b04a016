@@ -1,4 +1,4 @@
-![badge](https://make.fun/badge/u-jackxyz72-it-works-on-my-machine-one-line-excuse-8b04a016.svg)
+[![badge](https://make.fun/badge/u-jackxyz72-it-works-on-my-machine-one-line-excuse-8b04a016.svg)](https://make.fun/bounty/u-jackxyz72-it-works-on-my-machine-one-line-excuse-8b04a016)
 ![rank](https://make.fun/badge/u-jackxyz72-it-works-on-my-machine-one-line-excuse-8b04a016/Kikuk00/makefun-u-jackxyz72-it-works-on-my-machine-one-line-excuse-8b04a016/rank.svg)
 ![reward](https://make.fun/badge/u-jackxyz72-it-works-on-my-machine-one-line-excuse-8b04a016/Kikuk00/makefun-u-jackxyz72-it-works-on-my-machine-one-line-excuse-8b04a016/reward.svg)
 

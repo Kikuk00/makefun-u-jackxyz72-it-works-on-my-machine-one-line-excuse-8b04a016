@@ -14,6 +14,10 @@ LINE = (
 
 
 def main() -> None:
+    # Self-check the gate: the entry must be 1-200 characters, not only
+    # whitespace. Fail loudly instead of submitting an invalid line.
+    if not 1 <= len(LINE) <= 200 or not LINE.strip():
+        raise SystemExit("entry line outside the 1-200 character gate")
     output_dir = os.environ.get("OUTPUT_DIR", "/output")
     os.makedirs(output_dir, exist_ok=True)
     path = os.path.join(output_dir, "entry.txt")
